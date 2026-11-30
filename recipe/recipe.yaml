@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: matgl
-  version: "4.1.4"
+  version: "4.2.0"
   python_min: '3.11'
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/matgl-${{ version }}.tar.gz
-  sha256: 2133358cde6a88085f0a27ca7cb82aaeb166081253443ce2f3ef3520409a8718
+  sha256: 19c2cf2f14a73cf496002828e61f47d250b45238aae8fc6b29634976c1534bc0
 
 build:
   number: 0
